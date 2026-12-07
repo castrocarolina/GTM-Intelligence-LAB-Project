@@ -138,23 +138,6 @@ Deployment steps:
 5. Confirm the app starts successfully
 6. If needed, add `ANTHROPIC_API_KEY` under the app's Secrets settings; do not commit it to GitHub
 
-## Screenshots
 
-Add screenshots of the app here as the project matures, for example:
-
-- Segment dashboard
-- RFM clustering view
-- GTM brief output
-- Budget simulator panel
-
-## Deployment link
-
-Add the public Streamlit link here once deployed.
-
-Example:
-
-https://your-project-name.streamlit.app
-
-## Contact
 
 This project is part of a portfolio for roles in marketing analytics, marketing data science, product management, and product marketing.
